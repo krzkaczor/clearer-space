@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- iOS icon shape (rounded rect via clip) -->
+  <defs>
+    <clipPath id="iosClip">
+      <rect x="0" y="0" width="1024" height="1024" rx="224" ry="224"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#iosClip)">
+    <!-- Deep space background -->
+    <rect width="1024" height="1024" fill="#0B0E2D"/>
+
+    <!-- Subtle grid of stars (small dots) -->
+    <circle cx="120" cy="80" r="2" fill="#FFFFFF" opacity="0.6"/>
+    <circle cx="310" cy="140" r="1.5" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="780" cy="90" r="2.5" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="900" cy="200" r="1.5" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="60" cy="300" r="2" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="200" cy="450" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+    <circle cx="850" cy="380" r="2" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="950" cy="500" r="1.5" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="100" cy="600" r="2" fill="#FFFFFF" opacity="0.6"/>
+    <circle cx="750" cy="650" r="1.5" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="400" cy="120" r="1.5" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="600" cy="80" r="2" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="500" cy="200" r="1" fill="#FFFFFF" opacity="0.6"/>
+    <circle cx="160" cy="780" r="2" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="870" cy="720" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+    <circle cx="340" cy="850" r="2" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="680" cy="900" r="1.5" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="950" cy="850" r="2" fill="#FFFFFF" opacity="0.3"/>
+    <circle cx="80" cy="920" r="1.5" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="530" cy="950" r="2" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="450" cy="700" r="1" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="250" cy="250" r="1.5" fill="#FFFFFF" opacity="0.3"/>
+    <circle cx="700" cy="300" r="1" fill="#FFFFFF" opacity="0.4"/>
+    <circle cx="580" cy="560" r="1.5" fill="#FFFFFF" opacity="0.3"/>
+
+    <!-- Larger accent stars -->
+    <circle cx="180" cy="170" r="3.5" fill="#7EB8FF" opacity="0.8"/>
+    <circle cx="830" cy="460" r="3" fill="#FFD07E" opacity="0.7"/>
+    <circle cx="150" cy="520" r="3" fill="#FF9EBF" opacity="0.6"/>
+    <circle cx="880" cy="140" r="4" fill="#7EB8FF" opacity="0.6"/>
+    <circle cx="720" cy="820" r="3.5" fill="#A78BFA" opacity="0.5"/>
+
+    <!-- Saturn-like planet (top-left area) -->
+    <g transform="translate(200, 260)">
+      <circle cx="0" cy="0" r="52" fill="#FFD07E"/>
+      <!-- Ring -->
+      <ellipse cx="0" cy="0" rx="90" ry="20" fill="none" stroke="#FFE8B0" stroke-width="8" opacity="0.7"/>
+      <!-- Shadow band on planet -->
+      <circle cx="0" cy="0" r="52" fill="#E8B84E" opacity="0.3"/>
+      <rect x="-52" y="-8" width="104" height="16" rx="8" fill="#E8B84E" opacity="0.2"/>
+    </g>
+
+    <!-- Main planet (center) - large teal/cyan planet -->
+    <g transform="translate(512, 490)">
+      <!-- Planet body -->
+      <circle cx="0" cy="0" r="185" fill="#1A9E8F"/>
+      <!-- Continent-like flat shapes -->
+      <circle cx="-50" cy="-40" r="55" fill="#15BFA8" opacity="0.6"/>
+      <circle cx="60" cy="30" r="70" fill="#15BFA8" opacity="0.5"/>
+      <circle cx="-30" cy="70" r="40" fill="#15BFA8" opacity="0.4"/>
+      <circle cx="40" cy="-80" r="30" fill="#15BFA8" opacity="0.5"/>
+      <!-- Highlight -->
+      <circle cx="-60" cy="-60" r="100" fill="#20C9A8" opacity="0.15"/>
+    </g>
+
+    <!-- Small red/coral planet (right side) -->
+    <g transform="translate(800, 340)">
+      <circle cx="0" cy="0" r="40" fill="#FF6B6B"/>
+      <circle cx="-10" cy="-10" r="20" fill="#FF8585" opacity="0.5"/>
+      <circle cx="12" cy="8" r="8" fill="#FF5252" opacity="0.4"/>
+    </g>
+
+    <!-- Small purple moon (bottom-left) -->
+    <g transform="translate(280, 720)">
+      <circle cx="0" cy="0" r="32" fill="#A78BFA"/>
+      <circle cx="-8" cy="-6" r="15" fill="#C4B5FD" opacity="0.4"/>
+    </g>
+
+    <!-- Tiny distant planet -->
+    <circle cx="680" cy="180" r="16" fill="#FF9EBF"/>
+    <circle cx="680" cy="180" r="16" fill="#FFB8D0" opacity="0.3"/>
+
+    <!-- Orbital ring around main planet -->
+    <ellipse cx="512" cy="490" rx="280" ry="50" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.12" transform="rotate(-15, 512, 490)"/>
+
+    <!-- Sparkle/star accent (4-point star) -->
+    <g transform="translate(420, 300)" fill="#FFFFFF" opacity="0.9">
+      <polygon points="0,-16 3,-3 16,0 3,3 0,16 -3,3 -16,0 -3,-3"/>
+    </g>
+    <g transform="translate(750, 560)" fill="#FFFFFF" opacity="0.7">
+      <polygon points="0,-12 2,-2 12,0 2,2 0,12 -2,2 -12,0 -2,-2"/>
+    </g>
+    <g transform="translate(630, 400)" fill="#FFFFFF" opacity="0.5">
+      <polygon points="0,-8 1.5,-1.5 8,0 1.5,1.5 0,8 -1.5,1.5 -8,0 -1.5,-1.5"/>
+    </g>
+    <g transform="translate(300, 550)" fill="#7EB8FF" opacity="0.6">
+      <polygon points="0,-10 2,-2 10,0 2,2 0,10 -2,2 -10,0 -2,-2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1026 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6ABFA7232F432AFA0026896A /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6ABFA7222F432AFA0026896A /* DeviceActivity.framework */; };
+		6ABFA72B2F432AFA0026896A /* DeviceActivityMonitorExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6ABFA7202F432AFA0026896A /* DeviceActivityMonitorExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6ABFA7372F432B220026896A /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6ABFA7362F432B220026896A /* ManagedSettings.framework */; };
+		6ABFA7392F432B220026896A /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6ABFA7382F432B220026896A /* ManagedSettingsUI.framework */; };
+		6ABFA7412F432B220026896A /* ShieldConfigurationExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6ABFA7352F432B220026896A /* ShieldConfigurationExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6ABFA74B2F432B3F0026896A /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6ABFA7362F432B220026896A /* ManagedSettings.framework */; };
+		6ABFA7532F432B3F0026896A /* ShieldActionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6ABFA74A2F432B3F0026896A /* ShieldActionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6ABFA7002F43291B0026896A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6ABFA6E72F43291A0026896A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6ABFA6EE2F43291A0026896A;
+			remoteInfo = "clearspace-clone";
+		};
+		6ABFA70A2F43291B0026896A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6ABFA6E72F43291A0026896A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6ABFA6EE2F43291A0026896A;
+			remoteInfo = "clearspace-clone";
+		};
+		6ABFA7292F432AFA0026896A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6ABFA6E72F43291A0026896A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6ABFA71F2F432AFA0026896A;
+			remoteInfo = DeviceActivityMonitorExtension;
+		};
+		6ABFA73F2F432B220026896A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6ABFA6E72F43291A0026896A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6ABFA7342F432B220026896A;
+			remoteInfo = ShieldConfigurationExtension;
+		};
+		6ABFA7512F432B3F0026896A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6ABFA6E72F43291A0026896A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6ABFA7492F432B3F0026896A;
+			remoteInfo = ShieldActionExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6ABFA7302F432AFA0026896A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6ABFA7412F432B220026896A /* ShieldConfigurationExtension.appex in Embed Foundation Extensions */,
+				6ABFA72B2F432AFA0026896A /* DeviceActivityMonitorExtension.appex in Embed Foundation Extensions */,
+				6ABFA7532F432B3F0026896A /* ShieldActionExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6ABFA6EF2F43291A0026896A /* clearspace-clone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "clearspace-clone.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ABFA6FF2F43291B0026896A /* clearspace-cloneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "clearspace-cloneTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ABFA7092F43291B0026896A /* clearspace-cloneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "clearspace-cloneUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ABFA7202F432AFA0026896A /* DeviceActivityMonitorExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DeviceActivityMonitorExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ABFA7222F432AFA0026896A /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		6ABFA7352F432B220026896A /* ShieldConfigurationExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShieldConfigurationExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ABFA7362F432B220026896A /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		6ABFA7382F432B220026896A /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		6ABFA74A2F432B3F0026896A /* ShieldActionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShieldActionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6ABFA72C2F432AFA0026896A /* Exceptions for "DeviceActivityMonitorExtension" folder in "DeviceActivityMonitorExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6ABFA71F2F432AFA0026896A /* DeviceActivityMonitorExtension */;
+		};
+		6ABFA7422F432B220026896A /* Exceptions for "ShieldConfigurationExtension" folder in "ShieldConfigurationExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6ABFA7342F432B220026896A /* ShieldConfigurationExtension */;
+		};
+		6ABFA7542F432B3F0026896A /* Exceptions for "ShieldActionExtension" folder in "ShieldActionExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6ABFA7492F432B3F0026896A /* ShieldActionExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6ABFA6F12F43291A0026896A /* clearspace-clone */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "clearspace-clone";
+			sourceTree = "<group>";
+		};
+		6ABFA7022F43291B0026896A /* clearspace-cloneTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "clearspace-cloneTests";
+			sourceTree = "<group>";
+		};
+		6ABFA70C2F43291B0026896A /* clearspace-cloneUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "clearspace-cloneUITests";
+			sourceTree = "<group>";
+		};
+		6ABFA7242F432AFA0026896A /* DeviceActivityMonitorExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6ABFA72C2F432AFA0026896A /* Exceptions for "DeviceActivityMonitorExtension" folder in "DeviceActivityMonitorExtension" target */,
+			);
+			path = DeviceActivityMonitorExtension;
+			sourceTree = "<group>";
+		};
+		6ABFA73A2F432B220026896A /* ShieldConfigurationExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6ABFA7422F432B220026896A /* Exceptions for "ShieldConfigurationExtension" folder in "ShieldConfigurationExtension" target */,
+			);
+			path = ShieldConfigurationExtension;
+			sourceTree = "<group>";
+		};
+		6ABFA74C2F432B3F0026896A /* ShieldActionExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6ABFA7542F432B3F0026896A /* Exceptions for "ShieldActionExtension" folder in "ShieldActionExtension" target */,
+			);
+			path = ShieldActionExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6ABFA6EC2F43291A0026896A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA6FC2F43291B0026896A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7062F43291B0026896A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA71D2F432AFA0026896A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6ABFA7232F432AFA0026896A /* DeviceActivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7322F432B220026896A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6ABFA7372F432B220026896A /* ManagedSettings.framework in Frameworks */,
+				6ABFA7392F432B220026896A /* ManagedSettingsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7472F432B3F0026896A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6ABFA74B2F432B3F0026896A /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6ABFA6E62F43291A0026896A = {
+			isa = PBXGroup;
+			children = (
+				6ABFA6F12F43291A0026896A /* clearspace-clone */,
+				6ABFA7022F43291B0026896A /* clearspace-cloneTests */,
+				6ABFA70C2F43291B0026896A /* clearspace-cloneUITests */,
+				6ABFA7242F432AFA0026896A /* DeviceActivityMonitorExtension */,
+				6ABFA73A2F432B220026896A /* ShieldConfigurationExtension */,
+				6ABFA74C2F432B3F0026896A /* ShieldActionExtension */,
+				6ABFA7212F432AFA0026896A /* Frameworks */,
+				6ABFA6F02F43291A0026896A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6ABFA6F02F43291A0026896A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6ABFA6EF2F43291A0026896A /* clearspace-clone.app */,
+				6ABFA6FF2F43291B0026896A /* clearspace-cloneTests.xctest */,
+				6ABFA7092F43291B0026896A /* clearspace-cloneUITests.xctest */,
+				6ABFA7202F432AFA0026896A /* DeviceActivityMonitorExtension.appex */,
+				6ABFA7352F432B220026896A /* ShieldConfigurationExtension.appex */,
+				6ABFA74A2F432B3F0026896A /* ShieldActionExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6ABFA7212F432AFA0026896A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6ABFA7222F432AFA0026896A /* DeviceActivity.framework */,
+				6ABFA7362F432B220026896A /* ManagedSettings.framework */,
+				6ABFA7382F432B220026896A /* ManagedSettingsUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6ABFA6EE2F43291A0026896A /* clearspace-clone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ABFA7132F43291B0026896A /* Build configuration list for PBXNativeTarget "clearspace-clone" */;
+			buildPhases = (
+				6ABFA6EB2F43291A0026896A /* Sources */,
+				6ABFA6EC2F43291A0026896A /* Frameworks */,
+				6ABFA6ED2F43291A0026896A /* Resources */,
+				6ABFA7302F432AFA0026896A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6ABFA72A2F432AFA0026896A /* PBXTargetDependency */,
+				6ABFA7402F432B220026896A /* PBXTargetDependency */,
+				6ABFA7522F432B3F0026896A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6ABFA6F12F43291A0026896A /* clearspace-clone */,
+			);
+			name = "clearspace-clone";
+			packageProductDependencies = (
+			);
+			productName = "clearspace-clone";
+			productReference = 6ABFA6EF2F43291A0026896A /* clearspace-clone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6ABFA6FE2F43291B0026896A /* clearspace-cloneTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ABFA7162F43291B0026896A /* Build configuration list for PBXNativeTarget "clearspace-cloneTests" */;
+			buildPhases = (
+				6ABFA6FB2F43291B0026896A /* Sources */,
+				6ABFA6FC2F43291B0026896A /* Frameworks */,
+				6ABFA6FD2F43291B0026896A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6ABFA7012F43291B0026896A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6ABFA7022F43291B0026896A /* clearspace-cloneTests */,
+			);
+			name = "clearspace-cloneTests";
+			packageProductDependencies = (
+			);
+			productName = "clearspace-cloneTests";
+			productReference = 6ABFA6FF2F43291B0026896A /* clearspace-cloneTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6ABFA7082F43291B0026896A /* clearspace-cloneUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ABFA7192F43291B0026896A /* Build configuration list for PBXNativeTarget "clearspace-cloneUITests" */;
+			buildPhases = (
+				6ABFA7052F43291B0026896A /* Sources */,
+				6ABFA7062F43291B0026896A /* Frameworks */,
+				6ABFA7072F43291B0026896A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6ABFA70B2F43291B0026896A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6ABFA70C2F43291B0026896A /* clearspace-cloneUITests */,
+			);
+			name = "clearspace-cloneUITests";
+			packageProductDependencies = (
+			);
+			productName = "clearspace-cloneUITests";
+			productReference = 6ABFA7092F43291B0026896A /* clearspace-cloneUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6ABFA71F2F432AFA0026896A /* DeviceActivityMonitorExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ABFA72D2F432AFA0026896A /* Build configuration list for PBXNativeTarget "DeviceActivityMonitorExtension" */;
+			buildPhases = (
+				6ABFA71C2F432AFA0026896A /* Sources */,
+				6ABFA71D2F432AFA0026896A /* Frameworks */,
+				6ABFA71E2F432AFA0026896A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6ABFA7242F432AFA0026896A /* DeviceActivityMonitorExtension */,
+			);
+			name = DeviceActivityMonitorExtension;
+			packageProductDependencies = (
+			);
+			productName = DeviceActivityMonitorExtension;
+			productReference = 6ABFA7202F432AFA0026896A /* DeviceActivityMonitorExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		6ABFA7342F432B220026896A /* ShieldConfigurationExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ABFA7432F432B220026896A /* Build configuration list for PBXNativeTarget "ShieldConfigurationExtension" */;
+			buildPhases = (
+				6ABFA7312F432B220026896A /* Sources */,
+				6ABFA7322F432B220026896A /* Frameworks */,
+				6ABFA7332F432B220026896A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6ABFA73A2F432B220026896A /* ShieldConfigurationExtension */,
+			);
+			name = ShieldConfigurationExtension;
+			packageProductDependencies = (
+			);
+			productName = ShieldConfigurationExtension;
+			productReference = 6ABFA7352F432B220026896A /* ShieldConfigurationExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		6ABFA7492F432B3F0026896A /* ShieldActionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ABFA7552F432B3F0026896A /* Build configuration list for PBXNativeTarget "ShieldActionExtension" */;
+			buildPhases = (
+				6ABFA7462F432B3F0026896A /* Sources */,
+				6ABFA7472F432B3F0026896A /* Frameworks */,
+				6ABFA7482F432B3F0026896A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6ABFA74C2F432B3F0026896A /* ShieldActionExtension */,
+			);
+			name = ShieldActionExtension;
+			packageProductDependencies = (
+			);
+			productName = ShieldActionExtension;
+			productReference = 6ABFA74A2F432B3F0026896A /* ShieldActionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6ABFA6E72F43291A0026896A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					6ABFA6EE2F43291A0026896A = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					6ABFA6FE2F43291B0026896A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 6ABFA6EE2F43291A0026896A;
+					};
+					6ABFA7082F43291B0026896A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 6ABFA6EE2F43291A0026896A;
+					};
+					6ABFA71F2F432AFA0026896A = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					6ABFA7342F432B220026896A = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					6ABFA7492F432B3F0026896A = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 6ABFA6EA2F43291A0026896A /* Build configuration list for PBXProject "clearspace-clone" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6ABFA6E62F43291A0026896A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6ABFA6F02F43291A0026896A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6ABFA6EE2F43291A0026896A /* clearspace-clone */,
+				6ABFA6FE2F43291B0026896A /* clearspace-cloneTests */,
+				6ABFA7082F43291B0026896A /* clearspace-cloneUITests */,
+				6ABFA71F2F432AFA0026896A /* DeviceActivityMonitorExtension */,
+				6ABFA7342F432B220026896A /* ShieldConfigurationExtension */,
+				6ABFA7492F432B3F0026896A /* ShieldActionExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6ABFA6ED2F43291A0026896A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA6FD2F43291B0026896A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7072F43291B0026896A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA71E2F432AFA0026896A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7332F432B220026896A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7482F432B3F0026896A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6ABFA6EB2F43291A0026896A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA6FB2F43291B0026896A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7052F43291B0026896A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA71C2F432AFA0026896A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7312F432B220026896A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABFA7462F432B3F0026896A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6ABFA7012F43291B0026896A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6ABFA6EE2F43291A0026896A /* clearspace-clone */;
+			targetProxy = 6ABFA7002F43291B0026896A /* PBXContainerItemProxy */;
+		};
+		6ABFA70B2F43291B0026896A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6ABFA6EE2F43291A0026896A /* clearspace-clone */;
+			targetProxy = 6ABFA70A2F43291B0026896A /* PBXContainerItemProxy */;
+		};
+		6ABFA72A2F432AFA0026896A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6ABFA71F2F432AFA0026896A /* DeviceActivityMonitorExtension */;
+			targetProxy = 6ABFA7292F432AFA0026896A /* PBXContainerItemProxy */;
+		};
+		6ABFA7402F432B220026896A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6ABFA7342F432B220026896A /* ShieldConfigurationExtension */;
+			targetProxy = 6ABFA73F2F432B220026896A /* PBXContainerItemProxy */;
+		};
+		6ABFA7522F432B3F0026896A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6ABFA7492F432B3F0026896A /* ShieldActionExtension */;
+			targetProxy = 6ABFA7512F432B3F0026896A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6ABFA7112F43291B0026896A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6ABFA7122F43291B0026896A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6ABFA7142F43291B0026896A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "clearspace-clone/clearspace-clone.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"clearspace-clone/Preview Content\"";
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6ABFA7152F43291B0026896A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "clearspace-clone/clearspace-clone.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"clearspace-clone/Preview Content\"";
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6ABFA7172F43291B0026896A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-cloneTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/clearspace-clone.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/clearspace-clone";
+			};
+			name = Debug;
+		};
+		6ABFA7182F43291B0026896A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-cloneTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/clearspace-clone.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/clearspace-clone";
+			};
+			name = Release;
+		};
+		6ABFA71A2F43291B0026896A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-cloneUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "clearspace-clone";
+			};
+			name = Debug;
+		};
+		6ABFA71B2F43291B0026896A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-cloneUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "clearspace-clone";
+			};
+			name = Release;
+		};
+		6ABFA72E2F432AFA0026896A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DeviceActivityMonitorExtension/DeviceActivityMonitorExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DeviceActivityMonitorExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DeviceActivityMonitorExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone.DeviceActivityMonitorExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6ABFA72F2F432AFA0026896A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DeviceActivityMonitorExtension/DeviceActivityMonitorExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DeviceActivityMonitorExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DeviceActivityMonitorExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone.DeviceActivityMonitorExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6ABFA7442F432B220026896A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldConfigurationExtension/ShieldConfigurationExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShieldConfigurationExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShieldConfigurationExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone.ShieldConfigurationExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6ABFA7452F432B220026896A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldConfigurationExtension/ShieldConfigurationExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShieldConfigurationExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShieldConfigurationExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone.ShieldConfigurationExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6ABFA7562F432B3F0026896A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldActionExtension/ShieldActionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShieldActionExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShieldActionExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone.ShieldActionExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6ABFA7572F432B3F0026896A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldActionExtension/ShieldActionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RWHS52Z5U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShieldActionExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShieldActionExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kk.clearspace-clone.ShieldActionExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6ABFA6EA2F43291A0026896A /* Build configuration list for PBXProject "clearspace-clone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ABFA7112F43291B0026896A /* Debug */,
+				6ABFA7122F43291B0026896A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ABFA7132F43291B0026896A /* Build configuration list for PBXNativeTarget "clearspace-clone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ABFA7142F43291B0026896A /* Debug */,
+				6ABFA7152F43291B0026896A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ABFA7162F43291B0026896A /* Build configuration list for PBXNativeTarget "clearspace-cloneTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ABFA7172F43291B0026896A /* Debug */,
+				6ABFA7182F43291B0026896A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ABFA7192F43291B0026896A /* Build configuration list for PBXNativeTarget "clearspace-cloneUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ABFA71A2F43291B0026896A /* Debug */,
+				6ABFA71B2F43291B0026896A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ABFA72D2F432AFA0026896A /* Build configuration list for PBXNativeTarget "DeviceActivityMonitorExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ABFA72E2F432AFA0026896A /* Debug */,
+				6ABFA72F2F432AFA0026896A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ABFA7432F432B220026896A /* Build configuration list for PBXNativeTarget "ShieldConfigurationExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ABFA7442F432B220026896A /* Debug */,
+				6ABFA7452F432B220026896A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ABFA7552F432B3F0026896A /* Build configuration list for PBXNativeTarget "ShieldActionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ABFA7562F432B3F0026896A /* Debug */,
+				6ABFA7572F432B3F0026896A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6ABFA6E72F43291A0026896A /* Project object */;
+}
